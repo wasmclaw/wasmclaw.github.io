@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0d0d0d" />
+    <meta name="description" content="Open-source WASM web agent engine — Soul Spec persona native. Part of the ClawSouls ecosystem." />
+    <meta property="og:title" content="WasmClaw" />
+    <meta property="og:description" content="Open-source WASM web agent engine — Soul Spec persona native." />
+    <meta property="og:url" content="https://wasmclaw.dev" />
+    <meta property="og:type" content="website" />
+    <title>WasmClaw — WASM web agent engine</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0d0d0d;
+        --fg: #e0e0e0;
+        --fg-muted: #9a9a9a;
+        --accent: #39ff14;
+        --border: #1f1f1f;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, monospace;
+        line-height: 1.6;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+      }
+      main {
+        max-width: 640px;
+        width: 100%;
+      }
+      h1 {
+        font-size: 2.5rem;
+        letter-spacing: -0.03em;
+        margin-bottom: 0.5rem;
+      }
+      h1 .accent { color: var(--accent); }
+      .tag {
+        color: var(--fg-muted);
+        font-size: 1rem;
+        margin-bottom: 2.5rem;
+      }
+      .pitch {
+        font-size: 1.05rem;
+        color: var(--fg);
+        margin-bottom: 2rem;
+      }
+      ul.features {
+        list-style: none;
+        margin: 0 0 2rem 0;
+      }
+      ul.features li {
+        padding: 0.4rem 0;
+        color: var(--fg);
+      }
+      ul.features li::before {
+        content: '→';
+        color: var(--accent);
+        margin-right: 0.75rem;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+      }
+      .links a {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--fg);
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: all 0.15s ease;
+      }
+      .links a:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      footer {
+        color: var(--fg-muted);
+        font-size: 0.85rem;
+        border-top: 1px solid var(--border);
+        padding-top: 1.5rem;
+      }
+      footer a {
+        color: var(--fg-muted);
+        text-decoration: underline;
+      }
+      footer a:hover { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Wasm<span class="accent">Claw</span></h1>
+      <p class="tag">Open-source WASM web agent engine — Soul Spec persona native.</p>
+
+      <p class="pitch">
+        WasmClaw brings browser-native AI agents built on the
+        <a href="https://clawsouls.ai/spec" style="color: var(--accent);">Soul Spec</a>
+        persona format and in-browser inference. Zero server, zero API keys, full privacy.
+      </p>
+
+      <ul class="features">
+        <li>Browser-only runtime — no server required</li>
+        <li>Soul Spec persona format natively supported</li>
+        <li>WebLLM / Transformers.js in-browser inference</li>
+        <li>WebAssembly sandbox for tool execution</li>
+        <li>Swarm Memory sync across web + mobile</li>
+      </ul>
+
+      <div class="links">
+        <a href="https://github.com/wasmclaw/wasmclaw">GitHub</a>
+        <a href="https://www.npmjs.com/package/wasmclaw">npm</a>
+        <a href="https://clawsouls.ai">ClawSouls ecosystem</a>
+      </div>
+
+      <footer>
+        <p>Part of the <a href="https://clawsouls.ai">ClawSouls</a> ecosystem · Apache-2.0 licensed · Early development — follow <a href="https://github.com/wasmclaw/wasmclaw">the engine repo</a> for updates.</p>
+      </footer>
+    </main>
+  </body>
+</html>
